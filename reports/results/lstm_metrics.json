@@ -1,0 +1,14 @@
+{
+    "model": "PyTorch LSTM",
+    "training_samples": 8000,
+    "validation_samples": 5000,
+    "epochs": 3,
+    "vocabulary_size": 15000,
+    "max_length": 150,
+    "training_time_seconds": 25.14,
+    "prediction_time_seconds": 1.29,
+    "accuracy": 0.5396,
+    "precision": 0.5496,
+    "recall": 0.4384,
+    "f1_score": 0.4878
+}
